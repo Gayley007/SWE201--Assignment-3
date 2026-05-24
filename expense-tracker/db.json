@@ -1,0 +1,85 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "demo@test.com",
+      "password": "demo123",
+      "name": "Demo User"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Food",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "2",
+      "name": "Transport",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "3",
+      "name": "Shopping",
+      "color": "#ec4899"
+    },
+    {
+      "id": "4",
+      "name": "Bills",
+      "color": "#ef4444"
+    },
+    {
+      "id": "5",
+      "name": "Entertainment",
+      "color": "#8b5cf6"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "1",
+      "title": "Lunch at cafe",
+      "amount": 250,
+      "categoryId": "1",
+      "date": "2026-05-20",
+      "note": "Team lunch",
+      "userId": "1"
+    },
+    {
+      "id": "2",
+      "title": "Bus fare",
+      "amount": 50,
+      "categoryId": "2",
+      "date": "2026-05-21",
+      "note": "",
+      "userId": "1"
+    },
+    {
+      "id": "3",
+      "title": "Netflix subscription",
+      "amount": 499,
+      "categoryId": "5",
+      "date": "2026-05-22",
+      "note": "Monthly",
+      "userId": "1"
+    },
+    {
+      "title": "Lunch at cafe",
+      "amount": 250,
+      "date": "2026-05-20",
+      "categoryId": "1",
+      "note": "",
+      "userId": "1",
+      "id": "efeDz2EbEn8"
+    },
+    {
+      "title": "Travel to thimphu",
+      "amount": 600,
+      "date": "2026-05-24",
+      "categoryId": "2",
+      "note": "",
+      "userId": "1",
+      "id": "DIdM22YBl7U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
